@@ -7,7 +7,4 @@
 # Data Model
 
  * [Data model overview](/mozilla/mozilla-depends/wiki/Data-overview)
-
-## Knowledge Graph
-
- * [Namespace](/mozilla/mozilla-depends/Knowledge-Graph-Namespace)
+ * [Knowledge Graph](/mozilla/mozilla-depends/Knowledge)
