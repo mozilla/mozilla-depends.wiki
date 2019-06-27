@@ -1,0 +1,1 @@
+The knowledge graph represents predicate relations between entities as triples `(entity, predicate, entity)`. Relations can exists either among subjects, or from a subject to a literal (i.e. the string representation of arbitrary data).
