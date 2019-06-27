@@ -1,1 +1,1 @@
-Welcome to the mozilla-depends wiki!
+See table of content in the sidebar on the right.
