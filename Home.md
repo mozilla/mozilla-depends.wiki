@@ -1,1 +1,0 @@
-See table of content in the sidebar on the right.
