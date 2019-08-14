@@ -3,6 +3,7 @@
 # Detectors
 
  * [Detectors overview](/mozilla/mozilla-depends/wiki/Detectors-overview)
+ * [Retire.js detector](/mozilla/mozilla-depends/wiki/Retirejs-detector)
 
 # Data Model
 
