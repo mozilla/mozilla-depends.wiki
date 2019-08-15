@@ -4,6 +4,7 @@
 
  * [Detectors overview](/mozilla/mozilla-depends/wiki/Detectors-overview)
  * [Retire.js detector](/mozilla/mozilla-depends/wiki/Retirejs-detector)
+ * [Vulnerability databases](/mozilla/mozilla-depends/wiki/Vulnerability-databases)
 
 # Data Model
 
